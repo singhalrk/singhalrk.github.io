@@ -7,6 +7,5 @@ redirect_from:
   - /blog
 - /blog.html  
 ---
-
 # Sampling rare-events.
 
