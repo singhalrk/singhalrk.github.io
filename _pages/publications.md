@@ -7,6 +7,12 @@ redirect_from:
   - /publications.html
   - /publications
 ---
+Rico Angell, Raghav Singhal, Zachary Horvitz, Zhou Yu, Rajesh Ranganath, Kathleen McKeown, He He. [Estimating Tail Risks in Language Model Output Distributions](https://arxiv.org/pdf/2604.22167). ICML 2026 Spotlight.
+
+Noah Golowich, Fan Chen, Dhruv Rohatgi, Raghav Singhal, Carles Domingo-Enrich, Dylan J Foster, Akshay Krishnamurthy. [Reject, Resample, Repeat: Understanding Parallel Reasoning in Language Model Inference](https://arxiv.org/pdf/2603.07887). 
+
+Zachary Horvitz, Raghav Singhal, Hao Zou, Carles Domingo-Enrich, Zhou Yu, Rajesh Ranganath, Kathleen McKeown. [No Compute Left Behind: Rethinking Reasoning and Sampling with Masked Diffusion Models](https://arxiv.org/pdf/2510.19990). 
+
 Raghav Singhal, Zachary Horvitz, Ryan Teehan, Mengye Ren, Zhou Yu, Kathleen McKeown, Rajesh Ranganath. [A General Framework for Inference-time Scaling and Steering of Diffusion Models](https://arxiv.org/abs/2501.06848). ICML 2025
 
 Raghav Singhal, Mark Goldstein, Rajesh Ranganath. [What’s the score? Automated Denoising Score Matching for Nonlinear Diffusions](https://arxiv.org/abs/2407.07998). ICML 2024
