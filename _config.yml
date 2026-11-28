@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Raghav Singhal"
 title_separator          : "-"
 name                     : &name "Raghav Singhal"
-description              : &description "PhD Student in Computer Science at NYU, working on diffusion models, generative modeling, and applications of ML in healthcare."
+description              : &description "Post-Doc in AI at Columbia University working on diffusion models, generative modeling, and applications of ML in healthcare."
 url                      : https://singhalrk.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "singhalrk/singhalrk.github.io"
@@ -48,7 +48,7 @@ author:
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  linkedin         : "https://www.linkedin.com/in/raghav-singhal-a6a668159/" # Username
+  linkedin         : "raghav-singhal-a6a668159/" # Username
   twitter          : "_rk_singhal" # Username for X / Twitter
   vine             : # Username
   weibo            : # Username
